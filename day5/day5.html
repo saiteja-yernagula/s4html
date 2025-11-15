@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="height: ;">
+    <!-- 
+  
+  tables
+  it is used to represent the data in structured format
+
+  tables are defined with table tag
+  <table></table>
+
+  rows are defined with tr tag
+  cells are defined with td tag
+  cell heading are defined with th tag
+
+
+  attributes
+  1) border-it is used to specify a border 
+  <table border="1"></table>
+
+  2) cellpadding- it is used to create space inside of a cell
+  <table  cellpadding="10">
+
+ 3) cellspacing- it is used to creat space outside of a cell
+  <table  cellspacing="10">
+ 
+    4)width and height- it is used determine the size of an table 
+  <table  width="50%" height="400px">
+
+    5) bgcolor-used to specify a color
+    <tr bgcolor="red">
+
+    6) spanning- it is a process merging rows and columns using
+    rowspan and colspan
+
+
+
+  -->
+    <table border="1" cellpadding="10" cellspacing="10" width="50%" height="400px">
+        <tr bgcolor="red">
+            <th colspan="2">name</th>
+            <th>age</th>
+            <th>city</th>
+            <!-- <th>id</th> -->
+        </tr>
+        <tr>
+            <td>john</td>
+            <td rowspan="2">25</td>
+            <td colspan="2">hyd</td>
+            <!-- <td>1</td> -->
+        </tr>
+        <tr>
+            <td>jessy</td>
+            <td>23</td>
+            <td>vizag</td>
+            <!-- <td>2</td> -->
+        </tr>
+
+        <tr>
+            <td colspan="3">jessy</td>
+            <td>23</td>
+            <!-- <td>vizag</td>
+        <td>2</td> -->
+        </tr>
+
+
+
+        <table border="1" cellpadding="10" width="50%" height="400px">
+            <caption>heading of the table</caption>
+            <tr>
+                <td colspan="3">header</td>
+            </tr>
+            <tr>
+                <td colspan="3">Nav</td>
+            </tr>
+            <tr>
+                <td colspan="2">section</td>
+                <td rowspan="2">aside</td>
+            </tr>
+            <tr>
+                <td colspan="2">article</td>
+            </tr>
+            <tr>
+                <td colspan="3">footer</td>
+            </tr>
+        </table>
+
+
+    </table>
+</body>
+
+</html>

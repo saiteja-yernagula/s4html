@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>   
+
+    <!-- 
+    favicon
+    iframes
+    multimedia
+    semantics
+    details summary tag
+
+    forms
+    forms are used to collect informationn or data from
+    the user
+    forms allows users to submit the data to the server
+    in forms we can create text fields , radiobutton
+    ,checkboxex and dropdows
+
+    form are defined with form tag
+    <form></form>
+
+    form tag attributes
+    action 
+    method
+    
+    -->
+    <!-- 
+    input tag- it is used to create different text fields
+    based on type value
+
+        <input type="text">
+
+        different value in type
+        text 
+        password
+        email
+        number
+        date
+        datetime-local
+        file
+        search
+        url
+        range
+        submit
+        reset
+        color
+        month 
+        week
+
+
+        label - it is used to add a hint about a text field
+        <label for='val'>enter ur username</label>
+
+        for and id
+        both are used to form a relation between input
+        and label
+        <label for="username">enter ur username: </label>
+        <input type="text" id="username" ><br>
+
+        value
+        it is used add the pre defined value to
+        an form element
+        <input type="submit" value="login">
+
+
+        name
+        it will act as a key while submitting the form
+        <input type="text"  name="name"><br>
+
+        name='john'
+
+    
+http://127.0.0.1:5500/day8/day8.html?name=teja&email=teja%40gmail.com
+
+     -->
+
+     <!--  
+
+     http://127.0.0.1:5500/day8/day8.html?skillname=on
+     <form action="">
+         <div >select ur skill</div>
+         <input type="radio" id="front" name="skillname" value="frontend">
+         <label for="front">frontend</label><br>
+         
+        <input type="radio" id="back" name="skillname" value="backend">
+        <label for="back">backend</label>   <br>
+
+        <input type="submit" >
+     </form>
+     
+     -->
+
+     <!-- checkbox 
+      <form action="">
+        <div>select ur skilss</div>
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">html</label><br>
+
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">css</label> <br>
+        <input type="submit">
+      </form>
+      -->
+
+      <!-- 
+      
+      action
+      it should specify where the data should be submitted
+      <form action="server url"></form>
+
+      method
+      it specifies how data should be transfered
+      <form action="server url" method='GET'></form>
+      <form action="server url" method='POST'></form>
+
+      create a registration form
+      
+      create a simple login page - link with formsubmitco
+      -->
+      <form action="server.html" method="POST">
+        <label for="">enter ur name</label>
+        <input type="text" name="username">
+        <input type="submit">
+      </form>
+     
+     <!-- <form action="">
+        <label for="username">enter ur username: </label>
+        <input type="text" id="username" name="name"><br>
+
+        <label for="usermail">enter ur mail: </label>
+        <input type="email" id="usermail" name="email"><br>
+
+
+        <input type="submit" value="login">
+   
+     </form> -->
+    
+</body>
+</html>
